@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens */
+:root{
+  --card-bg: rgba(255,255,255,0.66);
+  --glass-border: rgba(255,255,255,0.6);
+  --muted: #6b7280;
+  --accent-1: #a78bfa;
+  --accent-2: #60a5fa;
+  --accent-3: #fda4af;
+}
+
+.dark {
+  --card-bg: rgba(15,23,42,0.56);
+  --glass-border: rgba(255,255,255,0.04);
+  --muted: #94a3b8;
+}
+
+/* Glass card look */
+.glass {
+  background: linear-gradient(135deg, rgba(255,255,255,0.65), rgba(255,255,255,0.36));
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(8px) saturate(120%);
+}
+
+/* cute rounded shadow */
+.soft-card {
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.08);
+}
+
+/* pretty focus */
+.input-focus:focus, .btn-focus:focus {
+  outline: none;
+  box-shadow: 0 0 0 6px rgba(167,139,250,0.12);
+  border-color: rgba(167,139,250,0.9);
+}
+
+/* tiny animation */
+.fade-in {
+  animation: fadeIn 300ms ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px) }
+  to { opacity: 1; transform: translateY(0) }
+}
+
+/* note chip colors */
+.note-color-0 { background: linear-gradient(135deg,#fff1f2,#ffedd5); }
+.note-color-1 { background: linear-gradient(135deg,#ede9fe,#eef2ff); }
+.note-color-2 { background: linear-gradient(135deg,#fef3c7,#fff7ed); }
+.note-color-3 { background: linear-gradient(135deg,#dcfce7,#ecffe7); }
+.note-color-4 { background: linear-gradient(135deg,#fce7f3,#fdf2f8); }
+
+/* dark adjustments */
+.dark .glass {
+  background: linear-gradient(180deg, rgba(17,24,39,0.6), rgba(17,24,39,0.46));
+}
